@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>FedEx | Entrega exprés, servicios de mensajería y envíos | Colombia</title>
+</head>
+<body>
+  <header>
+    <a id="principal_logo" href="#" aria-label="FedEx, inicio">Fed<span>Ex</span></a>
+
+    <button class="menu_btn" id="about_accounts_btn" type="button" aria-expanded="false" aria-controls="account_btn_menu" aria-label="Cuenta">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="9" r="4"></circle>
+        <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
+      </svg>
+    </button>
+    <ul id="account_btn_menu" class="submenu">
+      <li><a class="upper_letters" href="#">Iniciar sesión</a></li>
+      <li><a class="upper_letters" href="#">Crear un ID de usuario</a></li>
+      <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
+    </ul>
+
+    <button class="menu_btn" id="nav_bar_toggle" type="button" aria-expanded="false" aria-controls="nav_bar" aria-label="Menú"></button>
+    <nav id="nav_bar" class="nav_bar">
+      <form id="search_form" action="/search" method="get">
+        <label for="search_header" class="visually_hidden">Buscar</label>
+        <input id="search_header" name="q" placeholder="Search or Tracking numbers">
+        <button id="search_icon" type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10" cy="10" r="6.5"></circle>
+            <line x1="15" y1="15" x2="21" y2="21"></line>
+          </svg>
+        </button>
+      </form>
+
+      <section class="multiple_options">
+        <button class="menu_btn" id="sending" type="button" aria-expanded="false" aria-controls="menu_sending">
+          Envío <span class="chevron"></span>
+        </button>
+        <ul id="menu_sending" class="submenu">
+          <li><a href="#">FedEx® Electronic Trade Documents</a></li>
+          <li><a href="#">Obtener tarifas y tiempos de tránsito</a></li>
+          <li><a href="#">Global Trade Navigator</a></li>
+          <li><a href="#">Envío - Todas las características</a></li>
+          <li><a href="#">Programar y administrar recolecciones</a></li>
+          <li><a href="#">Información sobre las tarifas</a></li>
+          <li><a href="#">Buscar una ubicación</a></li>
+          <li><a href="#">Herramientas de envío</a></li>
+          <li><a href="#">Suministros de embalaje y envío</a></li>
+          <li><a class="upper_letters" href="#">Todos los servicios de envío</a></li>
+        </ul>
+
+        <button class="menu_btn" id="tracking" type="button" aria-expanded="false" aria-controls="menu_tracking">
+          Rastreo <span class="chevron"></span>
+        </button>
+        <ul id="menu_tracking" class="submenu">
+          <li>
+            <form id="tracking_form">
+              <label for="tracking_search_by_ID" class="visually_hidden">ID de rastreo</label>
+              <input id="tracking_search_by_ID" name="k" placeholder="Insertar número de ID de rastreo">
+              <button type="submit">Rastrear &rarr;</button>
+            </form>
+          </li>
+          <li><a href="#">Rastreo avanzado de envíos</a></li>
+          <li><a class="upper_letters" href="#">Todos los servicios de rastreo</a></li>
+        </ul>
+
+        <button class="menu_btn" id="helping" type="button" aria-expanded="false" aria-controls="menu_helping">
+          Ayuda <span class="chevron"></span>
+        </button>
+        <ul id="menu_helping" class="submenu">
+          <li><a href="#">Nuevo Centro de Bienvenida</a></li>
+          <li><a href="#">Centro de comercio electrónico</a></li>
+          <li><a href="#">Herramientas de aduana</a></li>
+          <li><a href="#">Reportar fraudes</a></li>
+          <li><a href="#">Alertas de servicio</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a class="upper_letters" href="#">Servicio al cliente</a></li>
+        </ul>
+
+        <button class="menu_btn" id="account" type="button" aria-expanded="false" aria-controls="menu_accounts">
+          Cuenta <span class="chevron"></span>
+        </button>
+        <ul id="menu_accounts" class="submenu">
+          <li><a href="#">Administración de FedEx</a></li>
+          <li><a href="#">Servicio de liberación</a></li>
+          <li><a href="#">Gestionar informes</a></li>
+          <li><a href="#">Mi perfil</a></li>
+          <li><a href="#">Preferencias de correo electrónico</a></li>
+          <li><a href="#">Libreta de direcciones</a></li>
+          <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
+        </ul>
+      </section>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1 id="hero_title">Conectados con el mañana.</h1>
+    </section>
+
+    <section id="tabs_section" class="tabs_section">
+      <div class="tabs_list">
+        <a class="tab_item" id="tab_rates" href="#">
+          <img src="images/icono_tarifas.svg" alt="">
+          <span>Tarifas y tiempos de tránsito</span>
+        </a>
+        <a class="tab_item active" id="tab_tracking" href="#">
+          <img src="images/icono_rastreo.svg" alt="">
+          <span>Rastrea</span>
+        </a>
+        <a class="tab_item" id="tab_sending" href="#">
+          <img src="images/icono_envio.svg" alt="">
+          <span>Envía</span>
+        </a>
+      </div>
+
+      <form id="hero_tracking_form" action="/search" method="get">
+        <label for="hero_tracking_input" class="visually_hidden">ID de rastreo</label>
+        <input id="hero_tracking_input" name="k" placeholder="ID DE RASTREO" required>
+        <button id="hero_tracking_btn" type="submit">Rastrear</button>
+      </form>
+    </section>
+
+    <section id="featured" class="featured">
+      <img src="images/despacho_aduanas.jpg" alt="Mujer empacando una caja en un almacén">
+      <h2>Haz más eficiente el despacho de aduanas con FedEx</h2>
+    </section>
+
+    <section id="locations_section" class="locations_section">
+      <form id="locations_form">
+        <label for="locations_input" class="visually_hidden">Código postal o ciudad, estado</label>
+        <input id="locations_input" name="loc" placeholder="Código postal o ciudad, estado">
+        <button type="submit">Encontrar oficinas</button>
+      </form>
+    </section>
+
+    <section id="notices" class="notices">
+      <p id="ieepa_notice">
+        ¿Estás buscando actualizaciones sobre los reembolsos de aranceles de la IEEPA?
+        <a href="#">Accede a nuestro portal del cliente.</a> Disponible solo en inglés.
+      </p>
+
+      <article id="fraud_alert" class="fraud_alert">
+        <h2>¡Alerta! Venta no autorizada de Guías FedEx</h2>
+        <p>
+          Te informamos que existen terceros ajenos a FedEx, que realizan ventas de guías electrónicas no
+          autorizadas por medios como redes sociales y páginas de Internet que no pertenecen a FedEx. FedEx no
+          realiza ventas a través de estas páginas de internet o redes sociales como WhatsApp, Facebook, entre
+          otras y nuestras guías pre-pagadas no son electrónicas.
+        </p>
+        <p>
+          Para más información o si tienes alguna duda con respecto a la legitimidad de algún servicio en el que
+          se usa la marca FedEx, te invitamos a consultar nuestra página o llamar a nuestro Centro de Atención al
+          601.508.54.05 (en Bogotá) o 01.8000.110.339 (si llamas desde cualquier ciudad en Colombia).
+        </p>
+        <p>
+          Si eres el remitente o el consignatario de un paquete enviado mediante una guía FedEx adquirida a
+          través de una red social o página de internet no autorizada, tu envío podrá ser interceptado. Para
+          realizar el proceso de liberación deberás llamar a nuestro Centro de Atención.
+        </p>
+      </article>
+    </section>
+
+    <section id="manage_shipments" class="quick_links">
+      <h2>Administra tus envíos</h2>
+      <ul>
+        <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
+        <li><a class="upper_letters" href="#">Alertas de servicio</a></li>
+        <li><a class="upper_letters" href="#">Herramientas en línea</a></li>
+        <li><a class="upper_letters" href="#">Horario de atención y servicios</a></li>
+      </ul>
+    </section>
+
+    <section id="promos" class="promos">
+      <article class="card">
+        <img src="images/tarifas_ultimo_minuto.jpg" alt="Tarifas de último minuto">
+        <h2>Aprovecha precios bajos para tus envíos</h2>
+        <p>
+          Si tienes un envío urgente, nuestra herramienta de Tarifas de Último Minuto te ofrece inmediatamente la
+          tarifa más económica. Aprovecha la capacidad disponible en nuestra red para realizar tus envíos urgentes
+          de una manera más flexible al mejor precio.
+        </p>
+        <small>* Se aplican algunas restricciones.</small>
+        <a class="upper_letters" href="#">Más detalles</a>
+      </article>
+
+      <article class="card">
+        <img src="images/aduana_eeuu.jpg" alt="Avión de carga FedEx">
+        <h2>La aduana de EE. UU. implementa nuevas reglas para las descripciones de mercancías</h2>
+        <p>
+          A partir del 12 de noviembre de 2024, cualquier envío entrante a los Estados Unidos con descripciones
+          ambiguas o sin descripción alguna de las mercancías podrá ser rechazado por la Oficina de Aduanas y
+          Protección Fronteriza de EE. UU. (CBP). Asegúrate de que tus envíos incluyan una descripción precisa de
+          las mercancías para evitar retrasos.
+        </p>
+        <a class="upper_letters" href="#">Más detalles</a>
+      </article>
+
+      <article class="card">
+        <img src="images/connect_plus.jpg" alt="FedEx International Connect Plus">
+        <h2>FedEx® International Connect Plus</h2>
+        <p>
+          Ofrece a tus clientes los tiempos de entrega que desean y los precios accesibles que le den a tu negocio
+          una ventaja. Haz crecer tu negocio a todo el mundo con FedEx® International Connect Plus.
+        </p>
+        <a class="upper_letters" href="#">Más información</a>
+      </article>
+
+      <article class="card">
+        <img src="images/sustainability.jpg" alt="Sustainability Insights">
+        <h2>FedEx® Sustainability Insights</h2>
+        <p>
+          Estamos en camino para ofrecer un futuro más sostenible con un enfoque centrado en datos con FedEx
+          Sustainability Insights, nuestra herramienta modernizada de reporte de emisiones para LAC. Visualiza tu
+          huella de emisiones a nivel de paquete y de cuentas para tus envíos de FedEx Express®. Se aplican algunas
+          exclusiones.
+        </p>
+        <a class="upper_letters" href="#">Conoce sobre tus emisiones</a>
+      </article>
+
+      <article class="card">
+        <img src="images/air_freight.jpg" alt="Global Air Freight">
+        <h2>Envíos con conexiones directas a más de 35 países.</h2>
+        <p>
+          En FedEx, seguimos desarrollando nuevas rutas para que nuestros clientes tengan nuevas oportunidades de
+          negocios. Global Air Freight es la solución perfecta, ya que ofrece un nuevo servicio diferido económico
+          para envíos de carga superiores a 500 kg.
+        </p>
+        <a class="upper_letters" href="#">Más información</a>
+      </article>
+
+      <article class="card">
+        <img src="images/salud.jpg" alt="Soluciones para la industria de la salud">
+        <h2>Soluciones de envío FedEx para la industria de la salud</h2>
+        <p>Explora y conoce más sobre las soluciones que tenemos para la industria de la salud.</p>
+        <a class="upper_letters" href="#">Descubre más</a>
+      </article>
+
+      <article class="card">
+        <img src="images/miercoles.jpg" alt="Descuentos de los miércoles">
+        <h2>Amamos los miércoles</h2>
+        <p>Consigue un 50% de descuento en tus envíos internacionales cada miércoles en los Centros de Envío FedEx.</p>
+        <a class="upper_letters" href="#">Más información</a>
+      </article>
+
+      <article class="card">
+        <img src="images/trazando_camino.jpg" alt="Trazando el camino hacia el éxito">
+        <h2>Trazando el camino hacia el éxito</h2>
+        <p>Conectamos Bogotá, Medellín y Miami para ampliar los horizontes de tu negocio.</p>
+        <a class="upper_letters" href="#">Más información</a>
+      </article>
+    </section>
+
+    <section id="more_fedex" class="more_fedex">
+      <h2>Más de FedEx</h2>
+      <p>
+        Para tus necesidades de importación, exportación o locales, paquetes livianos o pesados, envíos con
+        carácter de urgente o sin tanta prisa, FedEx te ofrece soluciones y un servicio en los cuales puedes
+        confiar.
+      </p>
+
+      <article class="card">
+        <img src="images/nuevo_en_fedex.jpg" alt="¿Eres nuevo en FedEx?">
+        <h3>¿Eres nuevo en FedEx?</h3>
+        <p>Nuestro nuevo Centro de Atención al Cliente te guía en todos los pasos necesarios para hacer un envío con FedEx.</p>
+        <a class="upper_letters" href="#">Permítenos ayudarte</a>
+      </article>
+
+      <article class="card">
+        <img src="images/abrir_cuenta.jpg" alt="Abrir una cuenta">
+        <h3>Abrir una cuenta</h3>
+        <p>
+          Aprovecha nuestros servicios y soluciones diseñados para satisfacer todas tus necesidades de envío.
+          Regístrate para obtener una cuenta FedEx de envíos. ¡Comencemos!
+        </p>
+        <a class="upper_letters" href="#">Abre tu cuenta</a>
+      </article>
+
+      <article class="card">
+        <img src="images/servicios_envio.jpg" alt="Servicios de envío">
+        <h3>Servicios de envío</h3>
+        <p>
+          Elige FedEx para entregar tus envíos importantes y urgentes desde y hacia más de 220 países y
+          territorios en todo el mundo. De importación, exportación o nacionales, expresos o menos urgentes,
+          paquetes pequeños o pesados, FedEx tiene el servicio a la medida de tus necesidades.
+        </p>
+        <a class="upper_letters" href="#">Ver las herramientas de envíos</a>
+      </article>
+    </section>
+
+    <section id="news" class="news">
+      <img src="images/noticias.jpg" alt="Empleado de FedEx">
+      <h3>Noticias recientes</h3>
+      <p>Lee las últimas novedades de FedEx en Latinoamérica y en el mundo.</p>
+      <a class="upper_letters" href="#">Suscríbete para recibir alertas de novedades</a>
+
+      <ul class="news_list">
+        <li><a href="#">Registro de pago para liberación de guía</a></li>
+        <li><a href="#">Nuevo FedEx International Connect Plus</a></li>
+        <li><a href="#">¡Nueva Agencia de aduanas de FedEx!</a></li>
+        <li><a href="#">FedEx® Global Returns</a></li>
+        <li><a href="#">Novedades sobre el servicio</a></li>
+        <li><a href="#">Indicadores de Servicio (solo en español)</a></li>
+        <li><a href="#">Información importante para envíos de hasta 200 USD</a></li>
+        <li><a href="#">Guía aérea – Tarifa de entrega con BSO (Opc. selec. de agente aduanal)</a></li>
+      </ul>
+      <a class="upper_letters" href="#">Más noticias</a>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="footer_columns">
+      <section>
+        <h3>Información de la compañía</h3>
+        <ul>
+          <li><a href="#">Acerca de FedEx</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Términos y condiciones - Nacional</a></li>
+          <li><a href="#">Binding Corporate Rules</a></li>
+          <li><a href="#">Información para Inversionistas</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Ayuda al cliente</h3>
+        <ul>
+          <li><a href="#">Herramientas en línea</a></li>
+          <li><a href="#">Información sobre el recargo por combustible</a></li>
+          <li><a href="#">Soluciones FedEx® Mobile</a></li>
+          <li><a href="#">Artículos prohibidos para envío</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Más sobre FedEx</h3>
+        <ul>
+          <li><a href="#">FedEx Developer Portal</a></li>
+          <li><a href="#">FedEx API</a></li>
+          <li><a href="#">FedEx Compatible</a></li>
+          <li><a href="#">Carreras</a></li>
+          <li><a href="#">Calendario Internacional de Días Festivos</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Idioma</h3>
+        <button class="menu_btn" id="language_btn" type="button" aria-expanded="false" aria-controls="menu_language">
+          Colombia — Spanish <span class="chevron"></span>
+        </button>
+        <ul id="menu_language" class="submenu">
+          <li><a href="#">English</a></li>
+          <li><a href="#">Spanish</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Seguir a FedEx</h3>
+        <ul id="social_links" class="social_links">
+          <li><a href="#" aria-label="Facebook"><img src="images/icono_facebook.svg" alt=""></a></li>
+          <li><a href="#" aria-label="X"><img src="images/icono_x.svg" alt=""></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="images/icono_youtube.svg" alt=""></a></li>
+          <li><a href="#" aria-label="LinkedIn"><img src="images/icono_linkedin.svg" alt=""></a></li>
+          <li><a href="#" aria-label="WhatsApp"><img src="images/icono_whatsapp.svg" alt=""></a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="footer_legal">
+      <p>© FedEx 1995-2026</p>
+      <ul>
+        <li><a href="#">Mapa del sitio</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Aviso de privacidad</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
