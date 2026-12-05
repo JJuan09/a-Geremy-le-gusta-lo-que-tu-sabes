@@ -1,463 +1,327 @@
-/* =========================================
-   RESET Y VARIABLES GLOBALES
-   ========================================= */
-:root {
-  --fedex-purple: #4D148C;
-  --fedex-orange: #FF6200;
-  --white: #FFFFFF;
-  --text-dark: #333333;
-  --text-muted: #767676;
-  --bg-light: #FAFAFA;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
+/* FUENTE DE LA LETRA !!NO LO TOQUEN¡¡*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+html,
 body {
-  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
-  color: var(--text-dark);
-  background-color: var(--white);
-  line-height: 1.4;
-}
-.visually_hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  border: 0;
-}
-
-.upper_letters {
-  text-transform: uppercase;
-}
-
-/* =========================================
-   HEADER Y NAVEGACIÓN (PARTE SUPERIOR)
-   ========================================= */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
 header {
-  background-color: var(--fedex-purple);
-  color: var(--white);
-  height: 75px;
-  padding: 0 12%;
-  display: flex;
-  align-items: center;
-  position: relative;
-  z-index: 100;
+  margin: 0;
+  padding: 0 40px;
 }
 
-/* Imagen banner: altura 250px, ancho automático, centrada y detrás del contenido */
+/* =========================================
+   HEADER
+   ========================================= */
+header {
+  position: relative;
+  width: 100%;
+  height: 75px;
+  padding: 0 40px;
+  box-sizing: border-box;
+  background-color: rgb(77, 21, 140);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* Imagen banner al fondo debajo del header */
 header > img[src="assets/banner.png"] {
   position: absolute;
-  top: 30px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  height: 525px;
-  max-width: none;
-  z-index: 1;
-  pointer-events: none;
+  top: 0px;
+  left: 0;
+  width: auto;
+  height: 570.3px;
+  z-index: -1;
 }
+/* LOGO */
 
-/* Logo FedEx en flujo normal dentro del header */
 #principal_logo {
+  order: 1;
   display: inline-flex;
   align-items: center;
-  margin-right: 40px;
+  justify-content: center;
+  margin: 0;
+  margin-left: 235px;
+  margin-right: -35px;
+  padding: 0;
   flex-shrink: 0;
-}
-
-#principal_logo img {
-  height: 30px;
-  width: auto;
-  display: block;
-}
-
-/* Mantén el hero y las pestañas por encima de la imagen */
-#hero {
-  position: relative;
-  z-index: 2;
-  background: transparent;
-  min-height: 250px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding-top: 40px;
-  text-align: center;
-}
-
-#tabs_section {
-  position: relative;
-  z-index: 2;
-  margin-top: -90px;
-  margin-bottom: 85px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0 20px;
-}
-
-/* Logo FedEx */
-#principal_logo {
-  position: absolute;
-  font-size: 32px;
-  font-weight: 300;
-  letter-spacing: -1.5px;
-  color: var(--white);
   text-decoration: none;
-  margin-right: 100px;
-  order: 1;
-  display:block;
-  align-items: baseline;
+  background-color: transparent;
+}
+#principal_logo img {
+  border-left: 500px;
+  width: 85px;
+  height: auto;
+  display:flex;
 }
 
-#principal_logo span {
-  color: var(--fedex-orange);
-}
+/* NAVEGACIÓN */
 
-/* Contenedor principal de navegación */
-.nav_bar {
-  display: flex;
-  align-items: center;
-  flex-grow: 1;
-  justify-content: space-between;
+#nav_bar {
   order: 2;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 65px;
+  min-width: 0;
 }
 
-/* Opciones del menú (Envío, Rastreo, Ayuda, Cuenta) */
+/* MENÚS */
+
 .multiple_options {
   display: flex;
   align-items: center;
-  gap: 28px;
-  order: 1;
+  justify-content: center;
+  gap: 38px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .menu_btn {
-  background: none;
+  background-color: transparent;
+  color: #FFFFFF;
   border: none;
-  color: var(--white);
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  padding: 8px 0;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 10px 0;
+  gap: 10px;
+  white-space: nowrap;
 }
 
-.menu_btn:hover {
-  opacity: 0.85;
-}
+/* FLECHAS */
 
-/* Flechitas (Chevron) */
 .chevron {
+  position: relative;
+  top: -2px;
   display: inline-block;
   width: 6px;
   height: 6px;
-  border-right: 1.5px solid var(--white);
-  border-bottom: 1.5px solid var(--white);
+  border-right: 1.5px solid #FFFFFF;
+  border-bottom: 1.5px solid #FFFFFF;
   transform: rotate(45deg);
-  margin-bottom: 3px;
 }
 
-/* Ocultar submenús por defecto hasta que JS los active */
-.submenu {
-  display: none;
-  position: absolute;
-  top: 75px;
-  background: var(--white);
-  color: var(--text-dark);
-  list-style: none;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-  padding: 15px 0;
-  min-width: 240px;
-  z-index: 200;
-}
+/* INICIAR SESIÓN */
 
-.submenu[aria-hidden="false"],
-.menu_btn[aria-expanded="true"] + .submenu {
-  display: block;
-}
-
-.submenu li a {
-  display: block;
-  padding: 10px 20px;
-  color: var(--text-dark);
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.submenu li a:hover {
-  background-color: #f2f2f2;
-  color: var(--fedex-purple);
-}
-
-/* Botón hamburguesa oculto en escritorio */
-#nav_bar_toggle {
-  display: none;
-}
-
-/* Formulario de búsqueda (Lupa a la derecha) */
-#search_form {
-  order: 2;
-  display: flex;
-  align-items: center;
-  margin-right: 15px;
-}
-
-#search_header {
-  display: none; /* Oculto en vista normal como en la captura, solo se ve la lupa */
-}
-
-#search_icon {
-  background: none;
-  border: none;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-#search_icon svg {
-  width: 22px;
-  height: 22px;
-  stroke: var(--white);
-  stroke-width: 1.8;
-  fill: none;
-}
-
-/* Botón Inscribirse / Iniciar sesión (Ubicado al extremo derecho) */
 #about_accounts_btn {
   order: 3;
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  width: auto;
+  min-width: max-content;
+  margin-left: auto;
+  padding: 8px 0;
+  background-color: transparent;
+  color: #FFFFFF;
+  border: none;
   font-size: 14px;
-  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 #about_accounts_btn::before {
   content: "Inscribirse/Iniciar sesión";
-  color: var(--white);
+  color: #FFFFFF;
+  font-size: 14px;
 }
 
-#about_accounts_btn svg {
-  width: 24px;
-  height: 24px;
-  stroke: var(--white);
-  stroke-width: 1.6;
-  fill: none;
-  border: 1.5px solid var(--white);
-  border-radius: 50%;
-  padding: 2px;
+/* ICONO USUARIO */
+
+img[src="assets/usuarioIcon2.png"] {
+  order: 4;
+  height: 34px;
+  width: 34px;
+  object-fit: contain;
+  flex-shrink: 0;
+  cursor: pointer;
+  margin-left: -22px;
+  flex-shrink: 0;
+}
+
+/* ICONO LUPA */
+
+img[src="assets/lupaIcon.png"] {
+  order: 5;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  margin-left: -5px;
+  flex-shrink: 0;
+}
+/* Contenedor de navegación (Centro y lupa) */
+#nav_bar {
+  order: 2;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
+  min-width: 0;
+}
+
+/* LUPA: posición derecha */
+.header_search {
+  order: 5;
+  display: flex;
+  align-items: center;
+  margin-right: 250px;
+  flex-shrink: 0;
+}
+/* buscador oculto con js*/
+#search_header {
+  display: none;
+  width: 200px;
+  height: 32px;
+  padding: 0 10px;
+  margin-right: 8px;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 13.5px;
+  color: #222222;
+  background-color: #FFFFFF;
+  border: none;
+}
+
+#search_header.open {
+  display: inline-block;
+} 
+
+
+/* Botón menú móvil oculto en escritorio */
+#nav_bar_toggle {
+  display: none;
+  width: 28px;
+  height: 28px;
+  background-color: transparent;
+  color: #FFFFFF;
+  border: none;
+}
+
+
+/* Submenús desplegables */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 75px;
+  width: 240px;
+  background-color: #FFFFFF;
+  color: #222222;
+  list-style: none;
+}
+
+.submenu a {
+  display: block;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #222222;
+  text-decoration: none;
 }
 
 #account_btn_menu {
-  right: 12%;
+  right: 10%;
 }
 
-/* =========================================
-   HERO Y TABS (SEGUNDA PARTE DE LA CAPTURA)
-   ========================================= */
-/* Ajusta la ruta de tu imagen de fondo morada aquí */
-#hero {
-  background-image: url("images/banner.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 490px;
+/* Formulario dentro del submenú de Rastreo */
+#tracking_form {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding-top: 75px;
+  padding: 8px;
+  gap: 6px;
+}
+
+#tracking_search_by_ID {
+  width: 100%;
+  height: 34px;
+  padding: 0 8px;
+  font-size: 13px;
+  color: #222222;
+  background-color: #FFFFFF;
+  border: 1px solid #CCCCCC;
+}
+
+#tracking_form button[type="submit"] {
+  height: 34px;
+  padding: 0 10px;
+  font-size: 13px;
+  color: #FFFFFF;
+  background-color: #FF6200;
+  border: none;
+}
+
+/*texto blanco en medio*/
+#hero {
+  width: 100%;
+  padding: 55px 20px 30px;
   text-align: center;
 }
 
 #hero_title {
-  color: var(--white);
-  font-size: 46px;
+  color: #ffffff;
+  font-size: 44px;
   font-weight: 300;
-  letter-spacing: -0.5px;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  margin: 0 auto;
 }
 
-/* Sección de pestañas y buscador superpuesta sobre el hero */
-#tabs_section {
-  margin-top: -315px; /* Sube las tarjetas dentro de la imagen del hero */
-  margin-bottom: 85px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  position: relative;
-  z-index: 10;
-  padding: 0 20px;
-}
-
-/* Contenedor de las 3 cajas */
+/* Imagenes en los cuadros*/
+/* Contenedor de las 3 pestañas */
 .tabs_list {
   display: flex;
-  align-items: center;
   justify-content: center;
-  margin-bottom: 35px;
+  align-items: center;
+  gap: 0px; /* separa los 3 cuadros entre sí */
 }
 
 .tab_item {
-  width: 165px;
-  height: 135px;
-  background-color: var(--white);
-  color: var(--text-dark);
+  width: 138px;
+  height: 100px;
+  padding: 12px 10px;
+  color: #000000;
   text-decoration: none;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 15px 12px;
-  font-size: 13px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  transition: transform 0.2s ease, background-color 0.2s ease;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-.tab_item img {
-  width: 42px;
-  height: 42px;
-  margin-bottom: 12px;
-  object-fit: contain;
-}
-
-/* Estado activo (Caja central "RASTREA" más alta y morada) */
-.tab_item.active {
-  background-color: var(--fedex-purple);
-  color: var(--white);
-  height: 155px; /* Más alta por arriba y por abajo */
-  z-index: 2;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-}
-
-/* Si el icono SVG es negro, lo vuelve blanco cuando la pestaña está activa */
-.tab_item.active img {
-  filter: brightness(0) invert(1);
-}
-
-/* Formulario de ID de rastreo */
-#hero_tracking_form {
-  display: flex;
-  align-items: stretch;
-  justify-content: center;
-  width: 100%;
-  max-width: 600px;
   gap: 8px;
 }
 
-#hero_tracking_input {
-  flex: 1;
-  height: 54px;
-  padding: 0 18px;
-  font-size: 14px;
-  border: none;
-  background-color: var(--white);
-  color: var(--text-dark);
-  outline: none;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+/* Cada cuadro por separado si quieres cambiarle tamaño, color o posición */
+#tab_rates {
+  background-color: #ffffff;
+  color: #000000;
 }
 
-#hero_tracking_input::placeholder {
-  color: #888888;
-  font-style: italic;
-  letter-spacing: 0.5px;
+#tab_tracking {
+  background-color: rgba(68, 7, 128, 0.996);
+  color: #ffffff;
+  height: 120px; /* un poco más alto como en la captura */
 }
 
-#hero_tracking_btn {
-  background-color: var(--fedex-orange);
-  color: var(--white);
-  border: none;
-  padding: 0 36px;
-  height: 54px;
-  font-size: 15px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-  transition: background-color 0.2s ease;
+#tab_sending {
+  background-color: #ffffff;
+  color: #000000;
 }
 
-#hero_tracking_btn:hover {
-  background-color: #e55800;
+/* Tamaño y posición de las imágenes dentro de las pestañas */
+.tab_item img {
+  width: 50px;
+  height: 50px;
+  max-width: 45px;
+  max-height: 45px;
+  object-fit:contain;
+  display: block;
 }
 
-/* =========================================
-   RESPONSIVE (MÓVIL Y TABLET)
-   ========================================= */
-@media (max-width: 992px) {
-  header {
-    padding: 0 5%;
-  }
-
-  .multiple_options {
-    display: none;
-  }
-
-  #nav_bar_toggle {
-    display: block;
-    order: 4;
-    width: 24px;
-    height: 18px;
-    border-top: 2px solid var(--white);
-    border-bottom: 2px solid var(--white);
-    position: relative;
-    margin-left: 15px;
-  }
-
-  #nav_bar_toggle::after {
-    content: "";
-    position: absolute;
-    top: 6px;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: var(--white);
-  }
-
-  #about_accounts_btn::before {
-    display: none;
-  }
-}
-
-@media (max-width: 600px) {
-  #hero_title {
-    font-size: 32px;
-    padding: 0 15px;
-  }
-
-  .tab_item {
-    width: 110px;
-    height: 115px;
-    font-size: 11px;
-    padding: 10px 6px;
-  }
-
-  .tab_item.active {
-    height: 130px;
-  }
-
-  #hero_tracking_form {
-    flex-direction: column;
-  }
+/* Pestaña activa */
+.tab_item.active {
+  background-color: rgba(69, 9, 128, 0.996);
+  color: #FFFFFF;
 }

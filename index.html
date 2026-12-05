@@ -8,96 +8,118 @@
 </head>
 <body>
   <header>
-    <img src="assets/banner.png" alt="Banner">
-    <a id="principal_logo" href="#" aria-label="FedEx, inicio">
-      <img src="assets/logo.png" alt="FedEx">
-    </a>
+  <!-- Banner de fondo -->
+  <img src="assets/banner.png" alt="Banner">
 
-    <button class="menu_btn" id="about_accounts_btn" type="button" aria-expanded="false" aria-controls="account_btn_menu" aria-label="Cuenta">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="9" r="4"></circle>
-        <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
-      </svg>
-    </button>
-    <ul id="account_btn_menu" class="submenu">
-      <li><a class="upper_letters" href="#">Iniciar sesión</a></li>
-      <li><a class="upper_letters" href="#">Crear un ID de usuario</a></li>
-      <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
-    </ul>
+  <!-- LOGO -->
+  <a id="principal_logo" href="#" aria-label="FedEx, inicio">
+    <img src="assets/logo.png" alt="FedEx">
+  </a>
 
-    <button class="menu_btn" id="nav_bar_toggle" type="button" aria-expanded="false" aria-controls="nav_bar" aria-label="Menú"></button>
-    <nav id="nav_bar" class="nav_bar">
-        <form id="search_form" action="/assets/lupaIcon.png" method="get">
-        <label for="search_header" class="visually_hidden">Buscar</label>
-        <input id="search_header" name="q" placeholder="Search or Tracking numbers">
-        <button id="search_icon" type="submit" aria-label="Buscar">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="10" cy="10" r="6.5"></circle>
-            <line x1="15" y1="15" x2="21" y2="21"></line>
-          </svg>
-        </button>
-      </form>
+  <!-- MENÚ DE NAVEGACIÓN -->
+  <nav id="nav_bar" class="nav_bar">
 
-      <section class="multiple_options">
-        <button class="menu_btn" id="sending" type="button" aria-expanded="false" aria-controls="menu_sending">
-          Envío <span class="chevron"></span>
-        </button>
-        <ul id="menu_sending" class="submenu">
-          <li><a href="#">FedEx® Electronic Trade Documents</a></li>
-          <li><a href="#">Obtener tarifas y tiempos de tránsito</a></li>
-          <li><a href="#">Global Trade Navigator</a></li>
-          <li><a href="#">Envío - Todas las características</a></li>
-          <li><a href="#">Programar y administrar recolecciones</a></li>
-          <li><a href="#">Información sobre las tarifas</a></li>
-          <li><a href="#">Buscar una ubicación</a></li>
-          <li><a href="#">Herramientas de envío</a></li>
-          <li><a href="#">Suministros de embalaje y envío</a></li>
-          <li><a class="upper_letters" href="#">Todos los servicios de envío</a></li>
-        </ul>
+    <section class="multiple_options">
 
-        <button class="menu_btn" id="tracking" type="button" aria-expanded="false" aria-controls="menu_tracking">
-          Rastreo <span class="chevron"></span>
-        </button>
-        <ul id="menu_tracking" class="submenu">
-          <li>
-            <form id="tracking_form">
-              <label for="tracking_search_by_ID" class="visually_hidden">ID de rastreo</label>
-              <input id="tracking_search_by_ID" name="k" placeholder="Insertar número de ID de rastreo">
-              <button type="submit">Rastrear &rarr;</button>
-            </form>
-          </li>
-          <li><a href="#">Rastreo avanzado de envíos</a></li>
-          <li><a class="upper_letters" href="#">Todos los servicios de rastreo</a></li>
-        </ul>
+      <!-- ENVÍO -->
+      <button class="menu_btn" id="sending" type="button"
+        aria-expanded="false" aria-controls="menu_sending">
+        Envío <span class="chevron"></span>
+      </button>
 
-        <button class="menu_btn" id="helping" type="button" aria-expanded="false" aria-controls="menu_helping">
-          Ayuda <span class="chevron"></span>
-        </button>
-        <ul id="menu_helping" class="submenu">
-          <li><a href="#">Nuevo Centro de Bienvenida</a></li>
-          <li><a href="#">Centro de comercio electrónico</a></li>
-          <li><a href="#">Herramientas de aduana</a></li>
-          <li><a href="#">Reportar fraudes</a></li>
-          <li><a href="#">Alertas de servicio</a></li>
-          <li><a href="#">Preguntas frecuentes</a></li>
-          <li><a class="upper_letters" href="#">Servicio al cliente</a></li>
-        </ul>
+      <ul id="menu_sending" class="submenu">
+        <li><a href="#">FedEx® Electronic Trade Documents</a></li>
+        <li><a href="#">Obtener tarifas y tiempos de tránsito</a></li>
+        <li><a href="#">Global Trade Navigator</a></li>
+        <li><a href="#">Envío - Todas las características</a></li>
+        <li><a href="#">Programar y administrar recolecciones</a></li>
+        <li><a href="#">Información sobre las tarifas</a></li>
+        <li><a href="#">Buscar una ubicación</a></li>
+        <li><a href="#">Herramientas de envío</a></li>
+        <li><a href="#">Suministros de embalaje y envío</a></li>
+        <li><a class="upper_letters" href="#">Todos los servicios de envío</a></li>
+      </ul>
 
-        <button class="menu_btn" id="account" type="button" aria-expanded="false" aria-controls="menu_accounts">
-          Cuenta <span class="chevron"></span>
-        </button>
-        <ul id="menu_accounts" class="submenu">
-          <li><a href="#">Administración de FedEx</a></li>
-          <li><a href="#">Servicio de liberación</a></li>
-          <li><a href="#">Gestionar informes</a></li>
-          <li><a href="#">Mi perfil</a></li>
-          <li><a href="#">Preferencias de correo electrónico</a></li>
-          <li><a href="#">Libreta de direcciones</a></li>
-          <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
-        </ul>
-      </section>
-    </nav>
-  </header>
+      <!-- RASTREO -->
+      <button class="menu_btn" id="tracking" type="button"
+        aria-expanded="false" aria-controls="menu_tracking">
+        Rastreo <span class="chevron"></span>
+      </button>
+
+      <ul id="menu_tracking" class="submenu">
+        <li>
+          <form id="tracking_form">
+            <label for="tracking_search_by_ID" class="visually_hidden">
+              ID de rastreo
+            </label>
+            <input id="tracking_search_by_ID" name="k"
+              placeholder="Insertar número de ID de rastreo">
+            <button type="submit">Rastrear &rarr;</button>
+          </form>
+        </li>
+        <li><a href="#">Rastreo avanzado de envíos</a></li>
+        <li><a class="upper_letters" href="#">Todos los servicios de rastreo</a></li>
+      </ul>
+
+      <!-- AYUDA -->
+      <button class="menu_btn" id="helping" type="button"
+        aria-expanded="false" aria-controls="menu_helping">
+        Ayuda <span class="chevron"></span>
+      </button>
+
+      <ul id="menu_helping" class="submenu">
+        <li><a href="#">Nuevo Centro de Bienvenida</a></li>
+        <li><a href="#">Centro de comercio electrónico</a></li>
+        <li><a href="#">Herramientas de aduana</a></li>
+        <li><a href="#">Reportar fraudes</a></li>
+        <li><a href="#">Alertas de servicio</a></li>
+        <li><a href="#">Preguntas frecuentes</a></li>
+        <li><a class="upper_letters" href="#">Servicio al cliente</a></li>
+      </ul>
+
+      <!-- CUENTA -->
+      <button class="menu_btn" id="account" type="button"
+        aria-expanded="false" aria-controls="menu_accounts">
+        Cuenta <span class="chevron"></span>
+      </button>
+
+      <ul id="menu_accounts" class="submenu">
+        <li><a href="#">Administración de FedEx</a></li>
+        <li><a href="#">Servicio de liberación</a></li>
+        <li><a href="#">Gestionar informes</a></li>
+        <li><a href="#">Mi perfil</a></li>
+        <li><a href="#">Preferencias de correo electrónico</a></li>
+        <li><a href="#">Libreta de direcciones</a></li>
+        <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
+      </ul>
+
+    </section>
+  </nav>
+
+  <!-- INICIAR SESIÓN -->
+  <button class="menu_btn" id="about_accounts_btn"
+    type="button" aria-expanded="false"
+    aria-controls="account_btn_menu">
+  </button>
+
+  <ul id="account_btn_menu" class="submenu">
+    <li><a class="upper_letters" href="#">Iniciar sesión</a></li>
+    <li><a class="upper_letters" href="#">Crear un ID de usuario</a></li>
+    <li><a class="upper_letters" href="#">Abrir una cuenta</a></li>
+  </ul>
+
+  <!-- ICONO USUARIO -->
+  <img class="header_user" src="assets/usuarioIcon2.png"
+    alt="Cuenta">
+
+  <!-- ICONO BÚSQUEDA -->
+  <div class="header_search">
+    <img src="assets/lupaIcon.png" alt="Buscar">
+    <input id="search_header" name="q"
+      placeholder="Search or Tracking numbers">
+  </div>
+
+</header>
 
   <main>
     <section id="hero" class="hero">
